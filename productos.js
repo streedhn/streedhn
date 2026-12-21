@@ -7,7 +7,7 @@ const TIENDA = {
  redes:{Instagram:"https://www.instagram.com/streedhn/",TikTok:"https://www.tiktok.com/@streedhn",Facebook:""},
  hero:{desktop:"images/portada.jpg",mobile:"",titulo:"FIRST DROP",eslogan:"WEAR YOUR WAY.",mostrarTexto:true,mostrarBoton:true},
  secciones:{novedades:true,categorias:true,lookbook:true,colecciones:true},
- categorias:{Camisetas:"images/4799.webp",Hoodies:"images/4790.webp"},
+ categorias:{Camisetas:"images/camisa.PNG",Hoodies:"images/hoodie.PNG"},
  colecciones:[{nombre:"First Drop",portada:"images/portada.jpg",fecha:"2026-12-21",descripcion:"Camisetas y hoodies oversize.",disponible:true}],
  looks:[
   {nombre:"Tortured Poet + Dice",productos:["tee-4798","hoodie-4789"]},
