@@ -5,7 +5,7 @@ const TIENDA = {
  nombre:"STREED STUDIOS", whatsapp:WHATSAPP, moneda:"HNL", logo:"images/logo.webp",
  anuncios:["STREED STUDIOS","WEAR YOUR WAY.","FIRST DROP","PEDIDOS POR WHATSAPP","HONDURAS"],
  redes:{Instagram:"https://www.instagram.com/streedhn/",TikTok:"https://www.tiktok.com/@streedhn",Facebook:"https://www.facebook.com/share/1Djvi4PrTY/?mibextid=wwXIfr"},
- hero:{desktop:"images/portada.jpg",mobile:"",titulo:"FIRST DROP",eslogan:"WEAR YOUR WAY.",mostrarTexto:true,mostrarBoton:true},
+ hero:{desktop:"images/portada.PNG",mobile:"",titulo:"FIRST DROP",eslogan:"WEAR YOUR WAY.",mostrarTexto:true,mostrarBoton:true},
  secciones:{novedades:true,categorias:true,lookbook:true,colecciones:true},
  categorias:{Camisetas:"images/camisa.png",Hoodies:"images/hoodie.png"},
  colecciones:[{nombre:"First Drop",portada:"images/coleccion.PNG",fecha:"2026-12-21",descripcion:"Camisetas y hoodies oversize.",disponible:true}],
