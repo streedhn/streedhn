@@ -16,14 +16,16 @@ const TIENDA = {
   {nombre:"Bad Bunny + 2027",productos:["tee-4797","hoodie-4792"]}
  ],
  informacion:{
- "Cómo comprar":"",
+ "Cómo comprar":"Comprar en STREED es súper fácil. Contamos con camisas y hoodies oversize para darle estilo a tu outfit. Para realizar tu pedido, solo escríbenos por WhatsApp o envíanos un DM a nuestro Instagram, dinos qué prenda te gusta y te ayudaremos con todo el proceso. ¡Elige tu estilo y viste diferente con STREED!",
  "Guía de tallas":"Extiende una prenda que te quede bien. Mide de axila a axila y del hombro al borde inferior. Consulta tu talla con estas dos medidas en centímetros.",
  "Envíos":"Indica tu municipio y departamento por WhatsApp para consultar cobertura, precio y plazo. El subtotal solo incluye las prendas.",
- "Cambios y devoluciones":"",
+ "Cambios y devoluciones":"En STREED queremos asegurarnos de que tu pedido sea exactamente lo que deseas. Una vez que el producto entre en producción y se haya cancelado el 50% del pago, no se permitirán cambios, modificaciones ni devoluciones. La única excepción será cuando exista algún error o inconveniente directamente atribuible a STREED, en cuyo caso nos haremos responsables y buscaremos una solución. Gracias por tu comprensión y por confiar en nosotros. ",
 
- "Preguntas frecuentes":"",
+ "Preguntas frecuentes":"¿Tienes dudas? ¡Aquí te ayudamos! En STREED contamos con camisas y hoodies oversize. Puedes realizar tus pedidos por WhatsApp o DM de Instagram. Para consultar precios, tallas disponibles, colores, métodos de pago y envíos, escríbenos directamente. Si tienes alguna otra pregunta, no dudes en contactarnos; estamos para ayudarte.",
 
- "Política de privacidad":" ","Términos y condiciones":""
+ "Política de privacidad":"En STREED respetamos y protegemos la privacidad de nuestros clientes. Toda la información personal que nos compartas al realizar tu pedido, como tu nombre, número de teléfono, dirección y datos de contacto, será utilizada únicamente para gestionar tu compra, coordinar entregas y mantener comunicación contigo. Nos comprometemos a no compartir ni divulgar tu información personal con terceros sin tu autorización, salvo cuando sea necesario para completar el servicio. Al comprar en STREED, tu información estará en buenas manos. ",
+  
+  "Términos y condiciones":"Al realizar una compra en STREED, aceptas nuestros términos y condiciones. Todos los pedidos se realizan por WhatsApp o DM de Instagram y requieren un anticipo del 50% para iniciar la producción. El cliente es responsable de verificar los detalles de su pedido antes de confirmar su compra. Una vez que la prenda entre en producción y se haya realizado el anticipo, no se aceptan cambios, modificaciones ni devoluciones, excepto cuando exista un error por parte de STREED. Los tiempos de entrega pueden variar según la demanda y el proceso de producción. Al confirmar tu pedido, aceptas estas condiciones. ¡Gracias por elegir STREED!"
  }
 };
 // Disponibilidad null indica que se confirma al realizar el pedido.
